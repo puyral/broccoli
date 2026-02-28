@@ -27,13 +27,14 @@
         systems = [
           "x86_64-linux"
           "aarch64-linux"
-          "aarch64-darwin"
+          # "riscv64-linux"
         ];
 
         perSystem =
           { self', ... }:
           {
             devShells.default = self'.devShells.broccoli;
+            packages.default = self'.packages.broccoli;
           };
 
       }
