@@ -1,0 +1,9 @@
+[workspace]
+members = [
+  "crates/broccoli",
+  "crates/broccoli-core"
+]
+resolver = "2"
+default-members = ["crates/broccoli"]
+
+[workspace.dependencies]
